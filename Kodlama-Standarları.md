@@ -1,0 +1,3 @@
+Bu doküman geçerli repo içerisindeki kodlama standartlarını tanımlamaktadır. Standartlar global tasarım kalıpları ve kodlama standartları baz alınarak oluşturulmuştur. Doküman içerisinde atıfta bulunulan diğer standartlara bire bir uyulacak, bu dokümanda aksi belirtilmedikçe üzerinde değişiklik yapılmayacaktır. Ancak burada belirtilen özel koşullar doğrultusunda OpenFlat'ın belirleyeceği yöntemler uygulanacaktır.
+
+C# programlama dili için [Microsoft Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/) uyum gösterilecektir.
