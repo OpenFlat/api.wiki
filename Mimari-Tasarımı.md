@@ -1,0 +1,1 @@
+Mimari Tasarımı Dokümanıdır
